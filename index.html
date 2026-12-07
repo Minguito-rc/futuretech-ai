@@ -3,37 +3,87 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FutureTech AI</title>
+<title>FutureTech AI | Building Tomorrow's Intelligence Today</title>
 
 <style>
-body{
+*{
 margin:0;
-font-family:Arial,sans-serif;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI,sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
 background:#050816;
 color:white;
-text-align:center;
+overflow-x:hidden;
 }
 
-.hero{
-padding:100px 20px;
+header{
+position:fixed;
+top:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(5,8,22,.9);
+backdrop-filter:blur(10px);
+z-index:1000;
 }
 
-h1{
-font-size:4rem;
+.logo{
+font-size:28px;
+font-weight:bold;
 color:#00d4ff;
 }
 
-p{
-font-size:1.2rem;
-max-width:800px;
+nav a{
+text-decoration:none;
+color:white;
+margin-left:20px;
+font-weight:600;
+}
+
+section{
+min-height:100vh;
+padding:120px 10%;
+display:flex;
+flex-direction:column;
+justify-content:center;
+}
+
+.hero{
+text-align:center;
+background:
+linear-gradient(rgba(5,8,22,.7),rgba(5,8,22,.8));
+}
+
+h1{
+font-size:70px;
+margin-bottom:20px;
+}
+
+.hero span{
+color:#00d4ff;
+}
+
+.hero p{
+font-size:22px;
+max-width:900px;
 margin:auto;
-line-height:1.8;
+line-height:1.7;
+color:#c7d2fe;
 }
 
 .btn{
 display:inline-block;
-margin-top:30px;
 padding:15px 35px;
+margin-top:30px;
 background:#00d4ff;
 color:white;
 text-decoration:none;
@@ -41,66 +91,312 @@ border-radius:50px;
 font-weight:bold;
 }
 
-.features{
+.title{
+font-size:55px;
+margin-bottom:25px;
+color:#00d4ff;
+}
+
+p{
+font-size:20px;
+line-height:1.8;
+max-width:1000px;
+}
+
+.cards{
 display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:20px;
-padding:50px;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+margin-top:50px;
 }
 
 .card{
 background:#111827;
-padding:25px;
+padding:30px;
 border-radius:20px;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+margin-bottom:15px;
+color:#00d4ff;
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:50px;
+}
+
+.stat{
+background:#111827;
+padding:35px;
+border-radius:20px;
+text-align:center;
+}
+
+.stat h2{
+font-size:50px;
+color:#00d4ff;
 }
 
 footer{
-padding:30px;
+padding:50px;
+text-align:center;
 background:#000;
 }
-</style>
 
+@media(max-width:900px){
+
+h1{
+font-size:45px;
+}
+
+.title{
+font-size:38px;
+}
+
+p{
+font-size:18px;
+}
+
+nav{
+display:none;
+}
+
+}
+</style>
 </head>
+
 <body>
+
+<header>
+
+<div class="logo">
+FutureTech AI
+</div>
+
+<nav>
+<a href="#about">About</a>
+<a href="#mission">Mission</a>
+<a href="#solutions">Solutions</a>
+<a href="#future">Future</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
 
 <section class="hero">
 
-<h1>FutureTech AI</h1>
+<h1>
+Building The Future With
+<span>Artificial Intelligence</span>
+</h1>
 
 <p>
-Building Tomorrow's Intelligence Today.
-FutureTech AI is a next-generation platform dedicated to
-Artificial Intelligence, innovation, education, emerging
-technologies and digital transformation.
+FutureTech AI is a next-generation technology company dedicated
+to innovation, artificial intelligence, education, and digital
+transformation. We help people and businesses understand the
+future and prepare for it today.
 </p>
 
-<a href="#" class="btn">
+<a href="#about" class="btn">
 Explore The Future
 </a>
 
 </section>
 
-<section class="features">
+<section id="about">
+
+<h2 class="title">
+Who We Are
+</h2>
+
+<p>
+FutureTech AI was founded with a vision to make advanced
+technology more accessible, understandable, and beneficial
+for everyone. We believe that Artificial Intelligence is
+one of the most important innovations in human history.
+</p>
+
+</section>
+
+<section id="mission">
+
+<h2 class="title">
+Our Mission
+</h2>
+
+<p>
+Our mission is to empower individuals, students,
+creators, entrepreneurs, and businesses through knowledge,
+innovation, and AI-powered solutions. We aim to bridge the
+gap between complex technology and everyday life.
+</p>
+
+</section>
+
+<section>
+
+<h2 class="title">
+Why FutureTech AI?
+</h2>
+
+<div class="cards">
 
 <div class="card">
-<h2>Artificial Intelligence</h2>
-<p>Learn and explore advanced AI technologies.</p>
+<h3>Innovation</h3>
+<p>We focus on technologies that will shape the next decade.</p>
 </div>
 
 <div class="card">
-<h2>Innovation</h2>
-<p>Discover the latest breakthroughs shaping the future.</p>
+<h3>Education</h3>
+<p>Making AI understandable for everyone.</p>
 </div>
 
 <div class="card">
-<h2>Technology</h2>
-<p>Stay informed about emerging technologies worldwide.</p>
+<h3>Future Vision</h3>
+<p>Helping people prepare for tomorrow's world.</p>
+</div>
+
 </div>
 
 </section>
 
+<section id="solutions">
+
+<h2 class="title">
+Our Solutions
+</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Artificial Intelligence</h3>
+<p>AI learning resources and practical applications.</p>
+</div>
+
+<div class="card">
+<h3>Digital Transformation</h3>
+<p>Helping organizations embrace technology.</p>
+</div>
+
+<div class="card">
+<h3>Technology Research</h3>
+<p>Exploring future innovations and opportunities.</p>
+</div>
+
+<div class="card">
+<h3>AI Tools</h3>
+<p>Discover the most effective modern AI platforms.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">
+The AI Revolution
+</h2>
+
+<p>
+Artificial Intelligence is transforming healthcare,
+education, business, software development, and scientific
+research. Companies that adapt early will be better
+positioned to thrive in the future economy.
+</p>
+
+</section>
+
+<section id="future">
+
+<h2 class="title">
+FutureTech Vision 2035
+</h2>
+
+<p>
+Our long-term ambition is to become a globally recognized
+technology platform that inspires innovation, promotes
+responsible AI development, and empowers millions of people
+to build a smarter future.
+</p>
+
+</section>
+
+<section>
+
+<h2 class="title">
+Our Impact
+</h2>
+
+<div class="stats">
+
+<div class="stat">
+<h2>AI</h2>
+<p>Powered Future</p>
+</div>
+
+<div class="stat">
+<h2>24/7</h2>
+<p>Innovation Mindset</p>
+</div>
+
+<div class="stat">
+<h2>Global</h2>
+<p>Technology Vision</p>
+</div>
+
+<div class="stat">
+<h2>∞</h2>
+<p>Growth Potential</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title">
+Join The Future
+</h2>
+
+<p>
+Technology never stops evolving. Neither should we.
+Join FutureTech AI and discover how innovation,
+knowledge, and Artificial Intelligence are shaping
+the world of tomorrow.
+</p>
+
+<a href="#" class="btn">
+Contact FutureTech AI
+</a>
+
+</section>
+
 <footer>
-© 2026 FutureTech AI | All Rights Reserved
+
+<h3>FutureTech AI</h3>
+
+<br>
+
+<p>
+Building Tomorrow's Intelligence Today
+</p>
+
+<br>
+
+<p>
+© 2026 FutureTech AI. All Rights Reserved.
+</p>
+
 </footer>
 
 </body>
